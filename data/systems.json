@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "note": "Illustrative spec sheet for a Zen-Technologies-style defense portfolio. Values are synthetic and for this exercise only.",
+    "fields_carry_units": true
+  },
+  "systems": {
+    "ads_mk1": {
+      "display_name": "ZEN Anti-Drone System Mk1 (Counter-UAS)",
+      "category": "counter_uas",
+      "specs": {
+        "detection_range": {"value": 3, "unit": "km"},
+        "effective_neutralization_range": {"value": 2, "unit": "km"},
+        "neutralization_time": {"value": 8, "unit": "s"},
+        "azimuth_coverage": {"value": 360, "unit": "deg"},
+        "power_draw": {"value": 4.5, "unit": "kW"}
+      }
+    },
+    "ads_mk2": {
+      "display_name": "ZEN Anti-Drone System Mk2 (Extended Range)",
+      "category": "counter_uas",
+      "specs": {
+        "detection_range": {"value": 6, "unit": "km"},
+        "effective_neutralization_range": {"value": 4, "unit": "km"},
+        "neutralization_time": {"value": 6, "unit": "s"},
+        "azimuth_coverage": {"value": 360, "unit": "deg"},
+        "power_draw": {"value": 7.0, "unit": "kW"}
+      }
+    },
+    "driving_sim_t90": {
+      "display_name": "ZEN T-90 Crew Driving Simulator",
+      "category": "training_simulator",
+      "specs": {
+        "visual_channels": {"value": 5, "unit": "count"},
+        "field_of_view": {"value": 200, "unit": "deg"},
+        "motion_platform_dof": {"value": 6, "unit": "count"},
+        "max_trainees": {"value": 3, "unit": "count"}
+      }
+    },
+    "small_arms_trainer": {
+      "display_name": "ZEN Small Arms Training Simulator",
+      "category": "training_simulator",
+      "specs": {
+        "firing_lanes": {"value": 10, "unit": "count"},
+        "max_target_range": {"value": 500, "unit": "m"},
+        "weapon_profiles": {"value": 24, "unit": "count"}
+      }
+    }
+  }
+}
